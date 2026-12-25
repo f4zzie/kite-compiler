@@ -1,6 +1,6 @@
 # 🪁 Kite — a small language and compiler built for learning
 
-[![CI](https://github.com/f4zzie/CompilerLanguage/actions/workflows/ci.yml/badge.svg)](https://github.com/f4zzie/CompilerLanguage/actions/workflows/ci.yml)
+[![CI](https://github.com/f4zzie/kite-compiler/actions/workflows/ci.yml/badge.svg)](https://github.com/f4zzie/kite-compiler/actions/workflows/ci.yml)
 
 Kite is a statically typed teaching language designed and implemented by a student compiler team.
 Kite source files use `.kite`, the compiler is written in conservative C++20, and programs are
